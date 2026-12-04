@@ -1,0 +1,19 @@
+{
+  "name": "JEE Command Center",
+  "short_name": "JEE CC",
+  "description": "Strict 30-day JEE preparation tracker: timetable, focus timer, revisions, mocks.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f1f5f9",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+/* JEE Command Center - extra styles beyond the utility classes in index.html */
+
+.timer-big {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .02em;
+}
+
+.pulse-dot {
+  display: inline-block; width: .55rem; height: .55rem; border-radius: 999px;
+  animation: pulse 1.5s infinite;
+}
+@keyframes pulse { 0%,100% { opacity:1; } 50% { opacity:.25; } }
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #c7d2fe; border-radius: 8px; }
+.dark ::-webkit-scrollbar-thumb { background: #4338ca; }
+
+@media print {
+  #sidebar, #bottomnav, #banner { display: none !important; }
+}

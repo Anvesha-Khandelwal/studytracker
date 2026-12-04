@@ -1,0 +1,13 @@
+node_modules/
+*.log
+serve.log
+
+# test + dev scripts
+test.js
+serve.js
+visual.js
+final_shots.js
+mobile_check.js
+
+# screenshots (dev only)
+*.png
